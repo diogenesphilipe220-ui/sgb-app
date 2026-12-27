@@ -463,3 +463,7 @@ select.invalido {
   .resumo dd { margin-bottom: 8px; }
   .campo--curto { max-width: none; }
 }
+/* Espaçamento entre os blocos da página inicial (Issue #1) */
+.conteudo > section + section {
+  margin-top: 32px;
+}
